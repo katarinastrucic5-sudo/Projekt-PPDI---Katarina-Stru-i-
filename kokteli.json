@@ -1,0 +1,117 @@
+{
+  "kokteli": [
+    {
+      "ime": "Pina Colada",
+      "opis": "Tropski klasik koji miriše na odmor i sunce.",
+      "sastojci": "60 ml bijelog ruma, 90 ml soka od ananasa, 30 ml kokosovog mlijeka, led",
+      "priprema": "Sve sastojke blendaj s ledom do glatke teksture. Posluži s ananasom.",
+      "slika": "slike/pinacolada.jpg"
+    },
+    {
+      "ime": "Tequila Sunrise",
+      "opis": "Poput zalaska - sladak, lagan i fotogeničan.",
+      "sastojci": "50 ml tequile, 100 ml soka od naranče, 10 ml grenadina",
+      "priprema": "Tequila i sok od naranče u čašu s ledom, grenadina se ulije zadnja.",
+      "slika": "slike/tequilasunrise.jpg"
+    },
+    
+    {
+      "ime": "Margarita",
+      "opis": "Kisela elegancija s dozom soli i karaktera.",
+      "sastojci": "50 ml tequile, 25 ml triple sec, 25 ml soka limete, sol na rubu čaše",
+      "priprema": "Promućkaj i posluži u soljenom rubu čaše.",
+      "slika": "slike/margarita.jpg"
+    },
+    {
+      "ime": "Blue Lagoon",
+      "opis": "Plavi ljetni vibe koji izgleda bolje nego što udara.",
+      "sastojci": "40 ml vodke, 20 ml blue curacao, limunada",
+      "priprema": "Sve pomiješaj u čaši s ledom.",
+      "slika": "slike/bluelagoon.jpg"
+    },
+    {
+      "ime": "Sex on the Beach",
+      "opis": "Voćni, sladak i lagano opasan.",
+      "sastojci": "40 ml vodke, 20 ml peach schnapps, 40 ml soka od brusnice, 40 ml soka od naranče",
+      "priprema": "Sve promiješaj u čaši s ledom.",
+      "slika": "slike/sexonthebeach.jpg"
+    },
+    {
+      "ime": "Mojito",
+      "opis": "Svježina mente i limete za vruće dane.",
+      "sastojci": "50 ml bijelog ruma, 1 limeta, menta, šećer, soda",
+      "priprema": "Zgnječi mentu i limetu, dodaj rum, led i sodu.",
+      "slika": "slike/mojito.jpg"
+    },
+    {
+      "ime": "Manhattan",
+      "opis": "Taman, ozbiljan i bez viška priče.",
+      "sastojci": "50 ml whiskeyja, 20 ml vermoutha, angostura bitters",
+      "priprema": "Promiješaj s ledom i procijedi.",
+      "slika": "slike/manhattan.jpg"
+    },
+    {
+      "ime": "Long Island Iced Tea",
+      "opis": "Varljivo lagan.",
+      "sastojci": "vodka, rum, gin, tequila, triple sec, cola",
+      "priprema": "Sve alkoholno + cola, lagano promiješati.",
+      "slika": "slike/longisland.jpg"
+    },
+    {
+      "ime": "Pornstar Martini",
+      "opis": "Sladak, voćan i malo razigran - za večeri koje ne planiraš previše ozbiljno.",
+      "sastojci": "40 ml vodke, 20 ml passion fruit likera, passion fruit",
+      "priprema": "Shakeati i poslužiti s pola marakuje.",
+      "slika": "slike/pornstarmartini.jpg"
+    },
+    {
+      "ime": "Espresso Martini",
+      "opis": "Tall, dark and handsome.",
+      "sastojci": "40 ml vodke, 30 ml kave, 20 ml kahlua, šećerni sirup",
+      "priprema": "Snažno shakeati i poslužiti s pjenom.",
+      "slika": "slike/espressomartini.jpg"
+    },
+    {
+      "ime": "Aperol Spritz",
+      "opis": "Ljetni klasik - zalazak, more i tranquilo.",
+      "sastojci": "60 ml prosecca, 40 ml aperola, soda, naranča",
+      "priprema": "Led + Aperol + Prosecco + soda.",
+      "slika": "slike/aperolspritz.jpg"
+    },
+    {
+      "ime": "Hugo Spritz",
+      "opis": "Lagani cvjetni koktel za duge, spore večeri.",
+      "sastojci": "prosecco, sirup od bazge, soda, menta",
+      "priprema": "Pomiješaj sve s ledom i mentom.",
+      "slika": "slike/hugospritz.jpg"
+    },
+    {
+      "ime": "Moscow Mule",
+      "opis": "Đumbir, limeta i hladan udar svježine.",
+      "sastojci": "vodka, ginger beer, limeta",
+      "priprema": "Sve u bakrenoj šalici s ledom.",
+      "slika": "slike/moscowmule.jpg"
+    },
+    {
+      "ime": "Negroni",
+      "opis": "Gorak, jak, elegantan i bez kompromisa.",
+      "sastojci": "gin, campari, vermouth",
+      "priprema": "Jednaki omjeri, promiješaj s ledom.",
+      "slika": "slike/negroni.webp"
+    },
+    {
+      "ime": "Old Fashioned",
+      "opis": "Minimalizam u čaši.",
+      "sastojci": "whiskey, šećer, bitters, narančina korica",
+      "priprema": "Zgnječi šećer + bitters, dodaj whiskey.",
+      "slika": "slike/oldfashioned.webp"
+    },
+    {
+      "ime": "Whiskey Sour",
+      "opis": "Savršeni balans snage i svježine.",
+      "sastojci": "whiskey, limun, šećer, bjelanjak (opcionalno)",
+      "priprema": "Shakeati i poslužiti s pjenom.",
+      "slika": "slike/whiskeysour.jpg"
+    }
+  ]
+}
